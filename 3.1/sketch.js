@@ -1,9 +1,7 @@
-// Project Title
-// Your Name
+// Button
+// Kaleb Bourgeois
 // Date
-//
-// Extra for Experts:
-// - describe what you did to take this project "above and beyond"
+// Function reference: https://github.com/yetyeeter1337/p5.Modbuttons/wiki/Button
 
 
 async function setup() {
