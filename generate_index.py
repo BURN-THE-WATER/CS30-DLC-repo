@@ -10,6 +10,7 @@ IGNORE = {
     "libraries",
     "sounds",
     "__pycache__"
+    ".vscode"
 }
 
 lines = []
