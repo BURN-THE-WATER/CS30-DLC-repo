@@ -6,6 +6,8 @@ All files are created by me and are not intended for use by other CS30 students.
 
 The directory structure follows the SaskDLC CS30 course structure.
 
+Credit: ChatGPT for auto-generating index.md
+
 ---
 
 <!-- PROJECTS_START -->
