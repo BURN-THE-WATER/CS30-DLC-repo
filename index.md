@@ -9,4 +9,30 @@ The directory structure follows the SaskDLC CS30 course structure.
 ---
 
 <!-- PROJECTS_START -->
+## 2.1
+
+- [Assignment](./2.1/Assignment/)
+
+## 2.2
+
+- [Demo](./2.2/Demo/)
+- [Project1](./2.2/Project1/)
+- [Project2](./2.2/Project2/)
+
+## 2.3
+
+- [Assignment 1](./2.3/Assignment 1/)
+- [Assignment 2](./2.3/Assignment 2/)
+
+## 2.4
+
+- [.vscode](./2.4/.vscode/)
+
+## 2.5
+
+- [.vscode](./2.5/.vscode/)
+
+## 3.1
+
+- [.vscode](./3.1/.vscode/)
 <!-- PROJECTS_END -->
