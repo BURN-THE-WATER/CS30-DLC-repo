@@ -9,8 +9,7 @@ IGNORE = {
     "images",
     "libraries",
     "sounds",
-    "__pycache__",
-    ".vscode"
+    "__pycache__"
 }
 
 lines = []
@@ -27,8 +26,12 @@ for section in sections:
     lines.append(f"## {section.name}\n")
 
     projects = sorted(
-        [p for p in section.iterdir()
-         if p.is_dir() and p.name not in IGNORE],
+        [
+            p for p in section.iterdir()
+            if p.is_dir()
+            and not p.name.startswith(".")
+            and p.name not in IGNORE
+        ],
         key=lambda p: p.name.lower()
     )
 
