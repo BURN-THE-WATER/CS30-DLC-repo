@@ -9,7 +9,7 @@ IGNORE = {
     "images",
     "libraries",
     "sounds",
-    "__pycache__"
+    "__pycache__",
     ".vscode"
 }
 
