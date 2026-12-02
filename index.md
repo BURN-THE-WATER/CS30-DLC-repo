@@ -28,13 +28,16 @@ Credit: ChatGPT for auto-generating index.md
 
 ## 2.4
 
-*No listed projects yet.*
+- [index](./2.4/index.html)
+- [sketch](./2.4/sketch.js)
 
 ## 2.5
 
-*No listed projects yet.*
+- [index](./2.5/index.html)
+- [sketch](./2.5/sketch.js)
 
 ## 3.1
 
-*No listed projects yet.*
+- [index](./3.1/index.html)
+- [sketch](./3.1/sketch.js)
 <!-- PROJECTS_END -->
