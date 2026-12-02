@@ -28,13 +28,13 @@ Credit: ChatGPT for auto-generating index.md
 
 ## 2.4
 
-- [.vscode](./2.4/.vscode/)
+*No listed projects yet.*
 
 ## 2.5
 
-- [.vscode](./2.5/.vscode/)
+*No listed projects yet.*
 
 ## 3.1
 
-- [.vscode](./3.1/.vscode/)
+*No listed projects yet.*
 <!-- PROJECTS_END -->
