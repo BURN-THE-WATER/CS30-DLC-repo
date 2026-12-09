@@ -38,8 +38,7 @@ Credit: ChatGPT for auto-generating index.md
 
 ## 3.1
 
-- [index](./3.1/index.html)
-- [sketch](./3.1/sketch.js)
+- [Bezier loading](./3.1/Bezier loading/)
 
 ## 5.1
 
