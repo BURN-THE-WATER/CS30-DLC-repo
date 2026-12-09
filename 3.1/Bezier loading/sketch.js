@@ -27,13 +27,13 @@ function draw() {
   
   for(let counter = 0; counter <= CURVECOUNT;counter++) {
     let yStretch = 1 + -counter * 0.06;
-    translatedPoints = bezierPointsToTranslate.map(bezierPoint => [bezierPoint[0], bezierPoint[1] *yStretch]); //Need to still fix distrubution 
+    translatedPoints = bezierPointsToTranslate.map(bezierPoint => [bezierPoint[0], bezierPoint[1] *yStretch]);
     // curves.push(translatedPoints);
 
     translatedPoints.unshift(bezierPoints[0]);
     translatedPoints.push(bezierPoints[bezierPoints.length-1]);
 
-    curves.push(p5bezier.new(translatedPoints)); // Somethings still wrong with making the curve object itself
+    curves.push(p5bezier.new(translatedPoints));
   }
 
   for(let i = 0; i < 5; i++) {
