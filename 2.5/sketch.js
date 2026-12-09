@@ -9,7 +9,7 @@
 let squareWidth;
 let squareHeight;
 let squareDimensions;
-let gridSize = 8; // MUST be even and included alongside drawGrid();
+let gridSize = 8; // MUST be even and included alongside drawGrid();  
 
 //Creating canvas and setting variables
 function setup() {
