@@ -40,4 +40,8 @@ Credit: ChatGPT for auto-generating index.md
 
 - [index](./3.1/index.html)
 - [sketch](./3.1/sketch.js)
+
+## 5.1
+
+- [Factorial Example](./5.1/Factorial Example/)
 <!-- PROJECTS_END -->
