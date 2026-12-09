@@ -12,7 +12,5 @@ async function setup() {
 
 function draw() {
   background(220);
-  noFill();
-  stroke(12, 340, 60);
   p5bezier.draw([[85, 20],[10, 10],[90, 90],[15, 80], [20, 100],]);
 }
