@@ -8,7 +8,7 @@ let bezierCurve;
 let bezierPoints = [];
 let time;
 
-const CURVECOUNT = 20;
+const CURVECOUNT = 10;
 
 let curves = [];
 
@@ -25,9 +25,11 @@ async function setup() {
 function draw() {
   setupCurves();
   animateCurves(1);
-  generateCurves(CURVECOUNT, 6);
+  generateCurves(CURVECOUNT, 1);
   renderCurves();
 }
+
+
 
 function animateCurves(speed) {
   time = frameCount * speed/100;
