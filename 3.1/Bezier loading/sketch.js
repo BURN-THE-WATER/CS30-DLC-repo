@@ -1,14 +1,16 @@
 // Bezier loading
 // Kaleb Bourgeois
-// Date
+// Dec 10th, 2026
 // Function reference: https://github.com/peilingjiang/p5.bezier
 
+//Initalizing variables
 let p5bezier;
-let bezierCurve;
 let bezierPoints = [];
+let anchorPoints = [];
 let time;
 
-const CURVECOUNT = 10;
+//Defining curvecount constant to act as a global monitor of the amount of curves to draw
+const CURVECOUNT = 5;
 
 let curves = [];
 
@@ -25,17 +27,19 @@ async function setup() {
 function draw() {
   setupCurves();
   animateCurves(1);
-  generateCurves(CURVECOUNT, 1);
+  generateCurves(CURVECOUNT, 2);
   renderCurves();
+  displayFrameRate();
 }
+
 
 
 
 function animateCurves(speed) {
   time = frameCount * speed/100;
-  bezierPoints[0][1] = height/2 * sin(time);
-  bezierPoints[1][1] = height/2 * sin(time + HALF_PI) + height;
-  bezierPoints[2][1] = height/2 * sin(time + PI) + height * 0.5;
+  bezierPoints[0][1] = height/2 * Math.sin(time);
+  bezierPoints[1][1] = height/2 * Math.sin(time + HALF_PI) + height;
+  bezierPoints[2][1] = height/2 * Math.sin(time + PI) + height * 0.5;
 }
 
 function generateCurves(amount, spacing) {
@@ -51,7 +55,7 @@ function generateCurves(amount, spacing) {
 }
 
 function renderCurves() {
-  for(let i = 0; i < CURVECOUNT; i++) {
+  for(let i = 0; i < curves.length; i++) {
     curves[i].draw();
   }
   curves = [];
@@ -60,5 +64,15 @@ function renderCurves() {
 function setupCurves() {
   background(220);
   noFill();
+}
+
+function displayFrameRate() {
+  push();
+  fill(0);
+  noStroke();
+  textSize(16);
+  textAlign(LEFT, TOP);
+  text(`FPS: ${Math.round(frameRate())}`, 10, 10);
+  pop();
 }
 
