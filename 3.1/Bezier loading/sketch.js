@@ -12,8 +12,10 @@ let time;
 //Defining curvecount constant to act as a global monitor of the amount of curves to draw
 const CURVECOUNT = 5;
 
+//Creating an array that stores all p5.bezier objects, a list is used because of the functions you can apply to a list (push, pop, unshift, map)
 let curves = [];
 
+//Setup of canvas and p5.bezier objects
 async function setup() {
   frameRate(240);
   let canvas = createCanvas(windowWidth, windowHeight);
