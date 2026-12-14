@@ -58,6 +58,7 @@ function animateCurves(speed, amplitude) {
 }
 
 //Drawing multiple curves with different amouints and spacing
+//Although creating new curve objects every frame is bloated, this method is more modular and readable compared to reusing objects
 function generateCurves(amount, spacing) {
   curves = []; //Clearing the array so new curves can be properly added
   //A for loop is used to draw differing amount of curves
