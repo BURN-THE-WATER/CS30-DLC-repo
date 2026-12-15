@@ -1,1 +1,16 @@
-Done in the quiz modulde. Will add response once graded
+1) I chose to install the p5.bezier library. Installing and using this library allowed me to use bezier curves with more than 4 points. Some advantages include:
+Simple usage of complex curves, if I were to try this in p5.js, it would be extremely difficult to combine 2 bezier curves to appear to be one curve with many control points.
+More complex projects are possible with more control points
+p5.bezier allows for reuse of curves for greater optimisation. I chose not to reuse curves because of my project's lightweight nature, and the increased complexity and decreased modularity that would result in reusing curves
+2) p5.bezier is well documented. The provided documentation (in the readme and on the website) explain the purpose of the library, as seen in this quote from the github readme:
+
+   "p5.bezier is a p5.js library engineered to assist you in creating Bézier curves. It is an enhancement of the original p5.js bezier() function, extending its capabilities beyond the limitation of four control points."
+
+
+
+Also in the readme, it specifically outlines how to use the functions in a concise and accessible way. The suggested usage of the functions are included in each function's description. Furthermore, the readme includes examples of the functions in action.
+
+
+
+3) I would recommend this library to others, because of it's strong documentation and useful additions to an existing p5.js function. I really liked how the documentation clearly outlined application of the functions in bullet points so it is easy to read. One complaint I have about the documentation is how additional resouces are difficult to find. On the github repo, it lists a website that inaccessible, and makes no mention about the current offical website (https://bezier.jiang.pl). This was a mild inconvenence because the website and readmer were identical in content, but the website was much easier to navigate. Other than that, I would recommend this library to anyone looking to push p5.js's curves past their limit.
+
