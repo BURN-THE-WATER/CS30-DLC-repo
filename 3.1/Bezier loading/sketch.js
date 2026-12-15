@@ -10,7 +10,7 @@ let anchorPoints = [];
 
 //Defining curvecount constant to act as a global monitor of the amount of curves to draw
 const CURVECOUNT = 5;
-const PHASE_OFFSET = Math.PI/2; //Cant be a constant becasue it needs to be defined in setup
+const PHASE_OFFSET = Math.PI/2;
 
 //Creating an array that stores all p5.bezier objects, an array is used to store Bezier instances and allow dynamic manipulation of the collection
 let curves = [];
