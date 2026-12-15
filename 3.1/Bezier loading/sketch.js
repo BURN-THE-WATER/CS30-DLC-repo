@@ -1,7 +1,7 @@
 // Bezier loading
 // Kaleb Bourgeois
 // Dec 12th, 2026
-// Function reference: https://github.com/peilingjiang/p5.bezier
+// Function reference: https://github.com/peilingjiang/p5.bezier, reference and library used in this project
 
 //Initalizing variables
 let p5bezier;
@@ -10,14 +10,13 @@ let anchorPoints = [];
 
 //Defining curvecount constant to act as a global monitor of the amount of curves to draw
 const CURVECOUNT = 5;
-let PHASE_OFFSETS; //Cant be a constant becasue it needs to be defined in setup
+const PHASE_OFFSET = Math.PI/2; //Cant be a constant becasue it needs to be defined in setup
 
 //Creating an array that stores all p5.bezier objects, an array is used to store Bezier instances and allow dynamic manipulation of the collection
 let curves = [];
 
 //Setup of canvas and p5.bezier objects
-async function setup() {
-  //Framerate set to 240 for my laptop display
+function setup() {
   frameRate(240);
 
   //Setting the canvas to a variable to set up p5.bezier
@@ -32,8 +31,6 @@ async function setup() {
   //Although these arrays are mutable, having more than 3 control points will result in incomplete functionality
   anchorPoints = [ [width * 0.0, height * 0.7],[width * 1.0, height * 0.7]];
   bezierPoints = [[width * 0.30, height * -0.6],[width * 0.3, height * 1.5],[width * 0.80, height * 0.60]];
-
-  PHASE_OFFSETS = HALF_PI;
 }
 
 //Draw loop
@@ -53,12 +50,13 @@ function animateCurves(speed, amplitude) {
 
   //Three distinct sin waves that manipulate the first three control points
   bezierPoints[0][1] = amplitude * Math.sin(time);
-  bezierPoints[1][1] = amplitude * Math.sin(time + PHASE_OFFSETS) + height;
-  bezierPoints[2][1] = amplitude * Math.sin(time + PHASE_OFFSETS * 2) + height * 0.5;
+  bezierPoints[1][1] = amplitude * Math.sin(time + PHASE_OFFSET) + height;
+  bezierPoints[2][1] = amplitude * Math.sin(time + PHASE_OFFSET * 2) + height * 0.5;
 }
 
 //Drawing multiple curves with different amouints and spacing
 //Although creating new curve objects every frame is bloated, this method is more modular and readable compared to reusing objects
+//With this method, it is understood that there will be stutters due to javascript garbage collection catching up
 function generateCurves(amount, spacing) {
   curves = []; //Clearing the array so new curves can be properly added
   //A for loop is used to draw differing amount of curves
@@ -82,8 +80,8 @@ function generateCurves(amount, spacing) {
 
 //Using a for loop to draw the curves to adapt based on the different amount of curves
 function renderCurves() {
-  for(let i = 0; i < curves.length; i++) {
-    curves[i].draw();
+  for(let curve of curves) {
+    curve.draw();
   }
 }
 
