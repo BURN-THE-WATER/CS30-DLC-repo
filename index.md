@@ -43,4 +43,5 @@ Credit: ChatGPT for auto-generating index.md
 ## 5.1
 
 - [Factorial Example](./5.1/Factorial Example/)
+- [Other examples](./5.1/Other examples/)
 <!-- PROJECTS_END -->
