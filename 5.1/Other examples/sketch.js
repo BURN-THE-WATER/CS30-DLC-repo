@@ -29,3 +29,32 @@ function triangleCalc(rows) {
 }
 
 console.log(triangleCalc(3));
+
+// Skipped to last example.
+function countSeven(num) {
+  if (num === 0) {
+    return 0;
+  }
+  if (num % 10 === 7) {
+    return 1 + countSeven(Math.floor(num/10));
+  }
+  else {
+    return countSeven(Math.floor(num/10));
+  }
+}
+
+console.log(countSeven(7712));
+/*
+
+is number 0?
+  return nothing
+
+is last digit 7?
+  yes- one + count rest with digit removed (floor rounding)
+
+not:
+  count rest with digit removed (floor rounding)
+
+
+break condition: highest place value has been counted
+*/
