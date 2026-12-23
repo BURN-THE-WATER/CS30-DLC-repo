@@ -44,6 +44,7 @@ function countSeven(num) {
 }
 
 console.log(countSeven(7712));
+
 /*
 
 is number 0?
@@ -57,4 +58,17 @@ not:
 
 
 break condition: highest place value has been counted
+*/
+
+//fractal tree
+function drawFractalTree() {
+
+}
+
+/* 
+Every branch wil have one in and two out
+Detail counter
+draw 2 branches given a start point and angle
+
+
 */
