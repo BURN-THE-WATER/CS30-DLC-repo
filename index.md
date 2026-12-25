@@ -44,4 +44,5 @@ Credit: ChatGPT for auto-generating index.md
 
 - [Factorial Example](./5.1/Factorial Example/)
 - [Other examples](./5.1/Other examples/)
+- [Serpenski Triangle](./5.1/Serpenski Triangle/)
 <!-- PROJECTS_END -->
